@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Quicksand:wght@300..700&display=swap');
+
+// $carousel-control-prev-icon-bg:      url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$carousel-control-color}'><path d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0'/></svg>");
+
+// $carousel-control-next-icon-bg:      url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$carousel-control-color}'><path d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/></svg>");
+
+
+$primary:       #FF0099;
+$secondary:     #FFB8E3;
+$light:         #FFFFFF;
+$dark:          #A32E74;
+
+$link-color:                              $dark;
+
+$carousel-caption-width:             70%;
+$carousel-caption-color:             $light;
+$carousel-caption-padding-y:         20%;
+$carousel-caption-spacer:            0;
+
+
+$font-family-base:            "Quicksand";
+$headings-font-family:        "Coiny";
+$headings-color:              #8F4A4A;
+
+
+// $card-spacer-y:                     $spacer !default;
+// $card-spacer-x:                     $spacer !default;
+// $card-title-spacer-y:               $spacer * .5 !default;
+// $card-title-color:                  null !default;
+// $card-subtitle-color:               null !default;
+// $card-border-width:                 var(--#{$prefix}border-width) !default;
+$card-border-color:                    none;
+// $card-border-radius:                var(--#{$prefix}border-radius) !default;
+// $card-box-shadow:                   null !default;
+// $card-inner-border-radius:          subtract($card-border-radius, $card-border-width) !default;
+// $card-cap-padding-y:                $card-spacer-y * .5 !default;
+// $card-cap-padding-x:                $card-spacer-x !default;
+// $card-cap-bg:                       rgba(var(--#{$prefix}body-color-rgb), .03) !default;
+// $card-cap-color:                    null !default;
+// $card-height:                       null !default;
+// $card-color:                        null !default;
+// $card-bg:                           var(--#{$prefix}body-bg) !default;
+// $card-img-overlay-padding:          $spacer !default;
+// $card-group-margin:                 $grid-gutter-width * .5 !default;
+
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+.navbar-brand {
+  font-family: Coiny;
+  text-transform: uppercase;
+  color: $primary;
+}
+
+.navbar-brand:hover, .navbar-brand:focus {
+  color: $dark;
+}
+
+
+.btn {
+  font-weight: 500;
+}
+
+.btn-lg, .btn-outline-light {
+  border-radius: 100vw;
+}
+
+.btn-lg {
+  font-weight: 600;
+  font-size: x-large;
+  text-transform: uppercase;
+}
+
+.btn-primary, .btn-primary:first-child:active {
+  color: $light;
+  background-color: $primary;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-outline-primary:hover, .btn-outline-primary:focus {
+  color: $light;
+  background-color: $dark;
+  border-color: $dark;
+}
+
+.btn-outline-primary:first-child:active {
+  color: $dark;
+  background-color: $light;
+  border-color: $dark;
+}
+
+.btn-outline-light:hover, .btn-outline-light:focus, .btn-outline-light:active {
+  color: $dark;
+}
+
+
+.nav-link {
+  color: $primary;
+  font-weight: 700;
+}
+
+.navbar-nav .nav-link.active {
+  color: $dark;
+}
+
+.nav-link:hover, .nav-link:focus {
+  color: $dark;
+}
+
+
+.display-1 {
+  color: $light;
+}
+
+.card-title {
+  color: $light;
+}
+
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+
+  .about-article {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .see-more-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (min-width: 1200px) {
+  
+
+  .featured-items {
+    grid-template-columns: repeat(3, 1fr);
+    justify-self: center;
+  }
+
+  .see-more-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .cart-divider {
+    grid-template-columns: 5fr 2fr;
+  }
+
+  // .display-1 {
+  //   font-size: 2rem;
+  // }
+
+}

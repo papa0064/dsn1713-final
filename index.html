@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>dsn1713-final</title>
+  <link rel="stylesheet" href="css/custom.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+  <body>
+    <header class="sticky-top">
+      <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container">
+
+          <a class="navbar-brand" href="index.html"><img src="images/assets/icons/tc-logo-103.svg" class="pe-2" alt="Toronto Cupcake logo" height="40px">Toronto Cupcake</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto align-items-center">
+              <a class="nav-link active px-4" aria-current="page" href="#">Home</a>
+              <a class="nav-link px-4" href="#">Products</a>
+              <a class="nav-link px-4" href="about.html">About</a>
+              <a class="nav-link px-4" href="cart.html"><img class="img-fluid" src="images/assets/icons/tc-view-cart-45.33.svg" alt="View Cart"></a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+
+    <main>
+      <section class="bg-light" id="hero">
+        
+        <div id="heroCarousel" class="carousel slide">
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img srcset="images/assets/images/tc-hero-halloween-batch-300.webp 300w, images/assets/images/tc-hero-halloween-batch-1200.webp 1200w, images/assets/images/tc-hero-halloween-batch-1920.webp 1920w" class="d-block w-100" alt="A display of three Halloween-themed cupcakes decorated with ghosts.">
+              <div class="carousel-caption d-block">
+                <a class="h1 display-1 text-decoration-none" href="#">Themed Cupcakes</a>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img srcset="images/assets/images/tc-hero-halloween-batch-300.webp 300w, images/assets/images/tc-hero-halloween-batch-1200.webp 1200w, images/assets/images/tc-hero-halloween-batch-1920.webp 1920w" class="d-block w-100" alt="A display of three Halloween-themed cupcakes decorated with ghosts.">
+              <div class="carousel-caption d-block">
+                <a class="h1 display-1 text-decoration-none" href="#">Themed Cupcakes</a>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+            
+          <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <div class="container text-center">
+            <button type="button" class="btn btn-lg btn-primary px-4 mb-3">Shop Now</button>          
+        </div>          
+
+      </section>
+
+
+      <section id="Featured">
+        <div class="container py-4">
+          <h2 class="h2 text-center">Featured</h2>
+          <hr class="border border-secondary">
+
+          <!-- Card Block -->
+          <div class="featured-items d-grid justify-content-center gap-5">
+
+            <div class="card" style="width: 18rem;">
+              <img src="images/assets/images/tc-featured-assorted-dozen-500.webp" class="card-img" alt="Top-down view of a platter holding various colourfully-decorated cupcakes.">
+              <div class="py-2 d-grid">
+                <button href="#" class="btn btn-primary mb-2">Assorted Dozen</button>
+                <div class="d-flex">
+                  <button class="btn btn-outline-primary col-9 me-2">View all products</button>
+                  <button class="btn btn-outline-primary col"><img src="images/assets/icons/tc-add-to-cart-64.svg" class="img-fluid" alt="Add item to cart"></button>
+                </div>                
+              </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+              <img src="images/assets/images/tc-featured-halloween-batch-500.webp" class="card-img" alt="A display of three Halloween-themed cupcakes decorated with ghosts.">
+              <div class="py-2 d-grid">
+                <button href="#" class="btn btn-primary mb-2">Halloween Dozen</button>
+                <div class="d-flex">
+                  <button class="btn btn-outline-primary col-9 me-2">View all products</button>
+                  <button class="btn btn-outline-primary"><img src="images/assets/icons/tc-add-to-cart-64.svg" class="img-fluid" alt="Add item to cart"></button>
+                </div>                
+              </div>
+            </div>
+
+            <div class="card" style="width: 18rem;">
+              <img src="images/assets/images/tc-featured-vanilla-coconut-cupcake-500.webp" class="card-img" alt="A Vanilla Coconut Cupcake on a white background.">
+              <div class="py-2 d-grid">
+                <button href="#" class="btn btn-primary mb-2">Vanilla Coconut Cupcake</button>
+                <div class="d-flex">
+                  <button class="btn btn-outline-primary col-9 me-2">View all products</button>
+                  <button class="btn btn-outline-primary"><img src="images/assets/icons/tc-add-to-cart-64.svg" class="img-fluid" alt="Add item to cart"></button>
+                </div>                
+              </div>
+            </div>
+
+          </div>
+          
+        </div>
+      </section>
+
+
+      <section class="bg-dark">
+        <div class="container py-5">
+
+          <div class="see-more-cards d-grid justify-content-center gap-5 py-5">
+
+            <div class="card bg-dark" style="width: 18rem;" data-bs-theme="dark" data-aos="zoom-in-right" data-aos-duration="700">
+              <h5 class="h3 card-title py-2">About</h5>
+              <img src="images/assets/images/tc-about-owner-823.webp" class="card-img" alt="Photo of Michelle Harrison holding a platter of colourfully-decorated cupcakes. She’s wearing a white shirt, an olive-coloured apron, and is posing in front of a light pink background.">
+              <div class="py-3">
+                <p class="card-text">Welcome to Toronto Cupcake! Founded in 2010, we are proud to be Toronto's leading destination for gourmet branded cupcakes. Whether you're celebrating a birthday, hosting a corporate event, or simply indulging in a sweet treat, our handcrafted cupcakes are made fresh daily using the finest ingredients. Explore our wide range of classic and seasonal flavors, and enjoy fast, reliable delivery across the GTA.</p>
+                <a href="about.html" class="btn btn-outline-light d-flex justify-content-center">See More</a>
+              </div>
+            </div>
+
+            <div class="card bg-dark" style="width: 18rem;" data-bs-theme="dark" data-aos="zoom-in-right" data-aos-duration="700" data-aos-delay="200">
+              <h5 class="h3 card-title py-2">Logo Orders</h5>
+              <img src="images/assets/icons/tc-logo-103.svg" class="card-img" alt="Toronto Cupcake Logo">
+              <div class="py-3">
+                <p class="card-text">At Toronto Cupcake, we believe that custom-branded cupcakes are more than just a treat—they’re a memorable way to make your corporate events stand out. Whether you're launching a new product, thanking loyal clients, or hosting a team celebration, our logo cupcakes are the perfect addition to elevate your brand presence. Each cupcake is designed with your corporate colors, logos, and slogans to create a cohesive and visually stunning display that's sure to impress.</p>
+                <a href="#" class="btn btn-outline-light d-flex justify-content-center">See More</a>
+              </div>
+            </div>
+
+            <div class="card bg-dark" style="width: 18rem;" data-bs-theme="dark" data-aos="zoom-in-right" data-aos-duration="700" data-aos-delay="400">
+              <h5 class="h3 card-title py-2">Product</h5>
+              <img src="images/assets/images/tc-home-product-360.webp" class="card-img" alt="Five vanilla cupcakes with white icing placed on a wooden platter.">
+              <div class="py-3">
+                <p class="card-text">Browse our wide selection of cupcake offerings, from selected dozens, to individual cupcake flavours, to specialty cupcakes for holidays and special occasions. Feeling festive for the spooky season? Order our Halloween Dozen to sweeten up your next party, available for a limited time.</p>
+                <a href="#" class="btn btn-outline-light d-flex justify-content-center">See More</a>
+              </div>
+            </div>
+
+            <div class="card bg-dark" style="width: 18rem;" data-bs-theme="dark" data-aos="zoom-in-right" data-aos-duration="700" data-aos-delay="600">
+              <h5 class="h3 card-title py-2">Delivery</h5>
+              <img src="images/assets/images/tc-home-delivery.webp" class="card-img" alt="A delivery driver driving down the road on a motorbike. The driver is dressed in red, wearing a coat, motorcycle helmet, and a delivery backpack.">
+              <div class="py-3">
+                <p class="card-text">Toronto Cupcake offers a swift and reliable cupcake delivery service throughout Toronto and the Greater Toronto Area (GTA). Whether you're planning a corporate event, celebrating a special occasion, or simply sending a sweet surprise, we’ve got you covered!</p>
+                <a href="#" class="btn btn-outline-light d-flex justify-content-center">See More</a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+
+    </main>
+
+    <footer class="bg-secondary py-5">
+      <div class="container">
+
+        <div class="footer-grid d-grid justify-content-between pb-4">
+
+          <div class="col mb-3">
+            <ul>
+              <li><a class="text-decoration-none" href="#">Instagram</a></li>
+              <li><a class="text-decoration-none" href="#">Bluesky</a></li>
+            </ul>
+          </div>
+
+          <div class="col mb-3">
+            <h6 class="h6">Useful Links</h6>
+            <ul>
+              <li><a class="link" href="https://cupcakestakethecake.blogspot.com">Cupcakes that Take the Cake - Blog</a></li>
+              <li><a class="link" href="https://www.callmecupcake.se/">Call Me Cupcake - Food Photography</a></li>
+            </ul>
+          </div>
+
+          <div class="col mb-3">
+            <h6 class="h6">Contact Us</h6>
+            <ul>
+              <li>+1 (877) 334-9468</li>
+              <li>(647) 478-9464</li>
+            </ul>
+          </div>
+
+          <div>
+            <ul>
+              <li><a class="text-decoration-none" href="#">Frequently Asked Questions</a></li>
+              <li><a class="text-decoration-none" href="#">Accessibility Settings</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+
+        <div class="d-flex justify-content-between">
+          <div>
+            <a href="#">Website Terms</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+          <p>All rights reserved © 2026 Toronto Cupcake</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
